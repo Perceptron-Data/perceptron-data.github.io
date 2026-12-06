@@ -1,7 +1,7 @@
 {
  "anuga-ism-koelnmesse-exhibitor-scraper": {
   "checked": 5,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -122,6 +122,11 @@
   "history": [
    {
     "checked": 5,
+    "date": "2026-12-06",
+    "passed": 5
+   },
+   {
+    "checked": 5,
     "date": "2026-11-29",
     "passed": 5
    },
@@ -151,7 +156,7 @@
  },
  "appstore-google-play-intelligence": {
   "checked": 3,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -183,7 +188,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 12,
+    "seconds": 5,
     "slug": "whatsapp-app-store",
     "title": "WhatsApp on the App Store (Germany): found by its id, bundle id net.whatsapp.WhatsApp, rating between 1 and 5 from at least 100,000 ratings",
     "title_de": "WhatsApp im App Store (Deutschland): über die ID gefunden, Bundle-ID net.whatsapp.WhatsApp, Bewertung zwischen 1 und 5 aus mindestens 100.000 Bewertungen"
@@ -216,7 +221,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 12,
+    "seconds": 5,
     "slug": "whatsapp-google-play",
     "title": "WhatsApp on Google Play: found by its package name, rating between 1 and 5, at least one billion installs",
     "title_de": "WhatsApp bei Google Play: über den Paketnamen gefunden, Bewertung zwischen 1 und 5, mindestens eine Milliarde Installationen"
@@ -241,13 +246,18 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 12,
+    "seconds": 5,
     "slug": "not-found-no-row",
     "title": "Two app ids that do not exist and a repeated App Store link become no row and no charge — only found apps are rows",
     "title_de": "Zwei App-IDs, die es nicht gibt, und ein wiederholter App-Store-Link ergeben keine Zeile und keine Kosten — nur gefundene Apps sind Zeilen"
    }
   ],
   "history": [
+   {
+    "checked": 3,
+    "date": "2026-12-06",
+    "passed": 3
+   },
    {
     "checked": 3,
     "date": "2026-11-29",
@@ -279,7 +289,7 @@
  },
  "arbeitsagentur-jobs-scraper": {
   "checked": 5,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -305,7 +315,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 5,
+    "seconds": 4,
     "slug": "electricians-berlin-20-jobs",
     "title": "A search for electricians (Elektriker) within 25 km of Berlin returns the 20 jobs asked for, each with title, employer, reference number and its job page on arbeitsagentur.de",
     "title_de": "Eine Suche nach Elektrikern im Umkreis von 25 km um Berlin liefert die 20 bestellten Stellen, jede mit Titel, Arbeitgeber, Referenznummer und ihrer Stellenseite auf arbeitsagentur.de"
@@ -326,7 +336,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 5,
+    "seconds": 4,
     "slug": "jobs-within-radius",
     "title": "Every job lies in Berlin or Brandenburg and at most 25 km from Berlin — the radius searched",
     "title_de": "Jede Stelle liegt in Berlin oder Brandenburg und höchstens 25 km von Berlin entfernt — im gesuchten Umkreis"
@@ -347,7 +357,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 5,
+    "seconds": 4,
     "slug": "full-descriptions",
     "title": "With full descriptions switched on, every job was fetched in detail (detailStatus ok) and at least 90 % carry the description text",
     "title_de": "Mit eingeschalteten Stellenbeschreibungen wurde jede Stelle im Detail abgerufen (detailStatus ok), mindestens 90 % tragen den Beschreibungstext"
@@ -366,7 +376,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 5,
+    "seconds": 4,
     "slug": "no-duplicate-jobs",
     "title": "No job is delivered or charged twice: 20 rows, 20 different reference numbers",
     "title_de": "Keine Stelle wird doppelt geliefert oder berechnet: 20 Zeilen, 20 verschiedene Referenznummern"
@@ -393,13 +403,18 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 5,
+    "seconds": 4,
     "slug": "proof-on-every-row",
     "title": "Every row names its source (the Jobsuche interface of the Bundesagentur für Arbeit), the search it answers and when it was retrieved",
     "title_de": "Jede Zeile nennt ihre Quelle (Jobsuche-Schnittstelle der Bundesagentur für Arbeit), die Suche, aus der sie stammt, und den Abrufzeitpunkt"
    }
   ],
   "history": [
+   {
+    "checked": 5,
+    "date": "2026-12-06",
+    "passed": 5
+   },
    {
     "checked": 5,
     "date": "2026-11-29",
@@ -431,7 +446,7 @@
  },
  "dach-eu-data-source-finder": {
   "checked": 5,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -556,6 +571,11 @@
   "history": [
    {
     "checked": 5,
+    "date": "2026-12-06",
+    "passed": 5
+   },
+   {
+    "checked": 5,
     "date": "2026-11-29",
     "passed": 5
    },
@@ -570,7 +590,7 @@
  },
  "eu-tenders-ted-scraper": {
   "checked": 3,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -663,6 +683,11 @@
   "history": [
    {
     "checked": 3,
+    "date": "2026-12-06",
+    "passed": 3
+   },
+   {
+    "checked": 3,
     "date": "2026-11-29",
     "passed": 3
    },
@@ -677,7 +702,7 @@
  },
  "free-website-contact-imprint-scraper": {
   "checked": 4,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -811,6 +836,11 @@
   "history": [
    {
     "checked": 4,
+    "date": "2026-12-06",
+    "passed": 4
+   },
+   {
+    "checked": 4,
     "date": "2026-11-29",
     "passed": 4
    },
@@ -840,7 +870,7 @@
  },
  "german-energy-assets-mastr": {
   "checked": 3,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -931,6 +961,11 @@
   "history": [
    {
     "checked": 3,
+    "date": "2026-12-06",
+    "passed": 3
+   },
+   {
+    "checked": 3,
     "date": "2026-11-29",
     "passed": 3
    },
@@ -945,7 +980,7 @@
  },
  "german-insolvency-handelsregister-monitor": {
   "checked": 4,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -969,7 +1004,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 15,
+    "seconds": 19,
     "slug": "matched-by-register-number",
     "title": "München HRB 6684 (Siemens AG): the company is matched by its register number, and the row carries court, register type and number as given",
     "title_de": "München HRB 6684 (Siemens AG): Die Firma wird über ihre Registernummer zugeordnet, die Zeile trägt Gericht, Registerart und Nummer wie angegeben"
@@ -992,7 +1027,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 15,
+    "seconds": 19,
     "slug": "no-insolvency-notice",
     "title": "The courts' insolvency notices were searched for this register number: no notice, the insolvency status is none",
     "title_de": "Die Insolvenzbekanntmachungen der Gerichte wurden nach dieser Registernummer durchsucht: keine Bekanntmachung, der Insolvenzstatus ist none"
@@ -1015,7 +1050,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 15,
+    "seconds": 19,
     "slug": "register-notices-read",
     "title": "The register notices of the last eight weeks were read: no announced deletion, and the row says from which day on it looked",
     "title_de": "Die Registerbekanntmachungen der letzten acht Wochen wurden gelesen: keine Löschungsankündigung, und die Zeile nennt, ab welchem Tag geprüft wurde"
@@ -1038,13 +1073,18 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 15,
+    "seconds": 19,
     "slug": "vat-id-valid-in-vies",
     "title": "The EU VAT ID DE129273398 is confirmed valid in the EU's VIES register",
     "title_de": "Die EU-USt-IdNr. DE129273398 ist im EU-Register VIES als gültig bestätigt"
    }
   ],
   "history": [
+   {
+    "checked": 4,
+    "date": "2026-12-06",
+    "passed": 4
+   },
    {
     "checked": 4,
     "date": "2026-11-29",
@@ -1061,7 +1101,7 @@
  },
  "google-ads-transparency-scraper": {
   "checked": 5,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -1085,9 +1125,16 @@
      ]
     },
     "link": null,
-    "reasons": null,
-    "result": "ok",
-    "seconds": 44,
+    "reasons": {
+     "de": [
+      "googleStatus unavailable: Quelle vorübergehend nicht erreichbar — erst bei Wiederholung ein Fehler"
+     ],
+     "en": [
+      "googleStatus unavailable: source temporarily unavailable — a failure only if it repeats"
+     ]
+    },
+    "result": "note",
+    "seconds": 71,
     "slug": "zalando-google-advertiser",
     "title": "zalando.de advertises on Google: found in the Ads Transparency Center, main advertiser Zalando, at least 1,000 ads",
     "title_de": "zalando.de wirbt bei Google: im Ads Transparency Center gefunden, Hauptwerbetreibender Zalando, mindestens 1.000 Anzeigen"
@@ -1116,9 +1163,16 @@
      ]
     },
     "link": null,
-    "reasons": null,
-    "result": "ok",
-    "seconds": 44,
+    "reasons": {
+     "de": [
+      "status unavailable: Quelle vorübergehend nicht erreichbar — erst bei Wiederholung ein Fehler"
+     ],
+     "en": [
+      "status unavailable: source temporarily unavailable — a failure only if it repeats"
+     ]
+    },
+    "result": "note",
+    "seconds": 71,
     "slug": "check24-google-and-bing",
     "title": "check24.de advertises on Google and on Microsoft (Bing): both platforms answered, the main Bing advertiser is CHECK24",
     "title_de": "check24.de wirbt bei Google und bei Microsoft (Bing): beide Plattformen haben geantwortet, Haupt-Werbekonto bei Bing ist CHECK24"
@@ -1143,7 +1197,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 44,
+    "seconds": 71,
     "slug": "duplicate-not-charged",
     "title": "The same company entered twice (https://www.zalando.de/) gets one row marked as duplicate and is not checked or charged again",
     "title_de": "Dieselbe Firma zweimal eingegeben (https://www.zalando.de/) wird als Duplikat markiert und nicht erneut geprüft oder berechnet"
@@ -1168,7 +1222,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 44,
+    "seconds": 71,
     "slug": "nonexistent-domain-not-charged",
     "title": "A domain that does not exist is reported as invalid input, with the reason, and is not charged",
     "title_de": "Eine Domain, die es nicht gibt, wird als ungültige Eingabe mit Begründung gemeldet und nicht berechnet"
@@ -1195,13 +1249,18 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 44,
+    "seconds": 71,
     "slug": "one-row-per-input",
     "title": "Every input gets exactly one row with a status and the time of the check",
     "title_de": "Jede Eingabe bekommt genau eine Zeile mit Status und Prüfzeitpunkt"
    }
   ],
   "history": [
+   {
+    "checked": 5,
+    "date": "2026-12-06",
+    "passed": 5
+   },
    {
     "checked": 5,
     "date": "2026-11-29",
@@ -1233,7 +1292,7 @@
  },
  "hiring-companies-germany": {
   "checked": 5,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -1255,7 +1314,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 54,
+    "seconds": 52,
     "slug": "ten-hiring-companies",
     "title": "A search for electricians (Elektriker) around Berlin returns the ten companies asked for, each with its open positions and the job pages on arbeitsagentur.de",
     "title_de": "Eine Suche nach Elektrikern um Berlin liefert die zehn bestellten Firmen, jede mit ihren offenen Stellen und den Stellenseiten auf arbeitsagentur.de"
@@ -1278,7 +1337,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 54,
+    "seconds": 52,
     "slug": "one-row-per-company",
     "title": "No company comes twice: every row has its own company key, the name without its legal form",
     "title_de": "Keine Firma kommt doppelt: Jede Zeile hat ihren eigenen Firmenschlüssel, den Namen ohne Rechtsform"
@@ -1297,7 +1356,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 54,
+    "seconds": 52,
     "slug": "website-status-on-every-row",
     "title": "Every row says how sure its website is: confirmed, group, not_confirmed or not_found",
     "title_de": "Jede Zeile sagt, wie sicher ihre Website ist: confirmed, group, not_confirmed oder not_found"
@@ -1320,7 +1379,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 54,
+    "seconds": 52,
     "slug": "confirmed-website-names-the-company",
     "title": "A website counts as confirmed only with evidence: the row carries the website and the reason – its legal notice names the company",
     "title_de": "Eine Website gilt nur mit Beleg als bestätigt: Die Zeile trägt die Website und die Begründung – ihr Impressum nennt die Firma"
@@ -1341,13 +1400,18 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 54,
+    "seconds": 52,
     "slug": "agencies-left-out",
     "title": "Temp agencies and private recruiters are left out by default: no row is marked as one",
     "title_de": "Zeitarbeit und private Vermittler fallen standardmäßig heraus: Keine Zeile ist als solche markiert"
    }
   ],
   "history": [
+   {
+    "checked": 5,
+    "date": "2026-12-06",
+    "passed": 5
+   },
    {
     "checked": 5,
     "date": "2026-11-29",
@@ -1364,7 +1428,7 @@
  },
  "imprint-impressum-website-contact-scraper": {
   "checked": 5,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -1539,6 +1603,11 @@
   "history": [
    {
     "checked": 5,
+    "date": "2026-12-06",
+    "passed": 5
+   },
+   {
+    "checked": 5,
     "date": "2026-11-29",
     "passed": 5
    },
@@ -1568,7 +1637,7 @@
  },
  "kununu-employer-data-scraper": {
   "checked": 4,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -1600,7 +1669,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 41,
+    "seconds": 43,
     "slug": "siemens-profile",
     "title": "Siemens AG: score between 1 and 5, at least 1,000 reviews, main location Munich, read from kununu.com/de/siemens",
     "title_de": "Siemens AG: Score zwischen 1 und 5, mindestens 1.000 Bewertungen, Hauptstandort München, gelesen auf kununu.com/de/siemens"
@@ -1625,7 +1694,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 41,
+    "seconds": 43,
     "slug": "siemens-salaries",
     "title": "Siemens salaries: salary ranges read from the salary page, together with the number kununu holds",
     "title_de": "Siemens-Gehälter: Gehaltsspannen von der Gehaltsseite, zusammen mit der Zahl, die kununu führt"
@@ -1654,7 +1723,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 41,
+    "seconds": 43,
     "slug": "bosch-profile",
     "title": "Bosch: the profile kununu shows for “bosch” (also when kununu forwards to another address), score between 1 and 5, at least 1,000 reviews",
     "title_de": "Bosch: das Profil, das kununu für „bosch“ zeigt (auch wenn kununu auf eine andere Adresse weiterleitet), Score zwischen 1 und 5, mindestens 1.000 Bewertungen"
@@ -1679,13 +1748,18 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 41,
+    "seconds": 43,
     "slug": "unknown-company-not-delivered",
     "title": "A company kununu does not know is neither delivered nor charged: only the 2 real companies come back, each once",
     "title_de": "Eine Firma, die kununu nicht kennt, wird weder geliefert noch berechnet: nur die 2 echten Firmen kommen zurück, jede einmal"
    }
   ],
   "history": [
+   {
+    "checked": 4,
+    "date": "2026-12-06",
+    "passed": 4
+   },
    {
     "checked": 4,
     "date": "2026-11-29",
@@ -1717,7 +1791,7 @@
  },
  "merge-dedupe-datasets-company-leads": {
   "checked": 5,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -1836,6 +1910,11 @@
   "history": [
    {
     "checked": 5,
+    "date": "2026-12-06",
+    "passed": 5
+   },
+   {
+    "checked": 5,
     "date": "2026-11-29",
     "passed": 5
    },
@@ -1850,7 +1929,7 @@
  },
  "messe-muenchen-exhibitor-list-scraper": {
   "checked": 4,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -1962,6 +2041,11 @@
   "history": [
    {
     "checked": 4,
+    "date": "2026-12-06",
+    "passed": 4
+   },
+   {
+    "checked": 4,
     "date": "2026-11-29",
     "passed": 4
    },
@@ -1991,7 +2075,7 @@
  },
  "pdf-to-markdown-converter": {
   "checked": 4,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -2021,7 +2105,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 10,
+    "seconds": 4,
     "slug": "pdf-paper-all-pages",
     "title": "A 15-page research paper (arXiv 1706.03762v7) is converted in full: status ok, 15 of 15 pages charged as text pages, the paper title as a Markdown heading and the section text",
     "title_de": "Ein 15-seitiger Fachartikel (arXiv 1706.03762v7) wird vollständig umgewandelt: Status ok, 15 von 15 Seiten als Textseiten abgerechnet, der Titel als Markdown-Überschrift und der Abschnittstext"
@@ -2044,7 +2128,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 10,
+    "seconds": 4,
     "slug": "pdf-paper-results-table",
     "title": "Table 2 of the same paper comes out as a table row: “Transformer (big)” with BLEU 28.4 (English–German) and 41.8 (English–French)",
     "title_de": "Tabelle 2 desselben Artikels kommt als Tabellenzeile heraus: „Transformer (big)“ mit BLEU 28,4 (Englisch–Deutsch) und 41,8 (Englisch–Französisch)"
@@ -2071,7 +2155,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 10,
+    "seconds": 4,
     "slug": "excel-typed-cells",
     "title": "An Excel file (pandas test file, fixed version) becomes a table with the exact cell values — whole numbers, decimals, TRUE/FALSE and dates",
     "title_de": "Eine Excel-Datei (pandas-Testdatei, feste Fassung) wird zur Tabelle mit den genauen Zellwerten — ganze Zahlen, Dezimalzahlen, TRUE/FALSE und Datumsangaben"
@@ -2096,13 +2180,18 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 10,
+    "seconds": 4,
     "slug": "missing-file-not-charged",
     "title": "A missing file (HTTP 404) is reported as failed with the reason and not charged — no empty document is delivered",
     "title_de": "Eine fehlende Datei (HTTP 404) wird als fehlgeschlagen mit Grund gemeldet und nicht berechnet — kein leeres Dokument"
    }
   ],
   "history": [
+   {
+    "checked": 4,
+    "date": "2026-12-06",
+    "passed": 4
+   },
    {
     "checked": 4,
     "date": "2026-11-29",
@@ -2134,7 +2223,7 @@
  },
  "xing-jobs-scraper": {
   "checked": 4,
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "examples": [
    {
     "checks": {
@@ -2158,7 +2247,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 30,
+    "seconds": 26,
     "slug": "twenty-python-jobs-berlin",
     "title": "A search for Python jobs around Berlin returns the 20 jobs asked for, each with title, company, XING job number and its job page on xing.com",
     "title_de": "Eine Suche nach Python-Stellen um Berlin liefert die 20 bestellten Stellen, jede mit Titel, Firma, XING-Stellennummer und ihrer Stellenseite auf xing.com"
@@ -2177,7 +2266,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 30,
+    "seconds": 26,
     "slug": "no-job-twice",
     "title": "No job is delivered twice",
     "title_de": "Keine Stelle wird doppelt geliefert"
@@ -2198,7 +2287,7 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 30,
+    "seconds": 26,
     "slug": "full-job-texts",
     "title": "With job pages switched on, every job page was read (detailStatus ok) and at least 90 % of the rows carry the job text",
     "title_de": "Mit eingeschalteten Stellenseiten wurde jede Stellenseite gelesen (detailStatus ok), mindestens 90 % der Zeilen tragen den Stellentext"
@@ -2215,13 +2304,18 @@
     "link": null,
     "reasons": null,
     "result": "ok",
-    "seconds": 30,
+    "seconds": 26,
     "slug": "salary-with-its-source",
     "title": "At least half of the jobs say where their salary comes from (salarySource: the employer or XING's estimate)",
     "title_de": "Mindestens die Hälfte der Stellen nennt, woher ihr Gehalt stammt (salarySource: Arbeitgeber oder Schätzung von XING)"
    }
   ],
   "history": [
+   {
+    "checked": 4,
+    "date": "2026-12-06",
+    "passed": 4
+   },
    {
     "checked": 4,
     "date": "2026-11-29",
